@@ -1,6 +1,23 @@
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="Smart Collaboration API cover with a sample of its code">
+
 # Smart Collaboration API
 
-API for team project collaboration: projects, comments, dashboard and role-based access. NestJS, Prisma, PostgreSQL and Redis.
+**API for team project collaboration: projects, comments, dashboard and role-based access**
+
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+
+<a href="https://github.com/imamhossenbu/smart-collaboration-frontend"><b>smart-collaboration-frontend</b></a>
+
+</div>
+
+---
 
 ## Features
 
